@@ -26,6 +26,9 @@
     "typescript": "^5.6.0"
   },
   "pnpm": {
+    "overrides": {
+      "postcss": "^8.5.34"
+    },
     "onlyBuiltDependencies": []
   }
 }
